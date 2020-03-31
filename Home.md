@@ -19,7 +19,7 @@ The last portion of the location, elevation can be omitted but provides an even 
 In addition to automatically open and closing the door, GPIO push buttons have been added so that you can manually
 open and close it when needed.
 
-The H-Bridge is controlled using GPIO pins 14 (open) and 15 (close).  The push buttons use pins 18 (open) and 23 (close).
+The H-Bridge is controlled using GPIO pins 14 (open) and 15 (close).  The push buttons use pins 18 (open) and 23 (close).  Note, the open and close buttons are pulled High by default and therefore you need to attach the other end of the buttons to ground.
 
 Refer to the H-Bridge picture below and connect the following GPIO pins to the corresponding  H-Bridge Pins:
 
